@@ -6,7 +6,7 @@ A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakSton
 
 - Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories
 
-7,772 clips, 0.61 GB unpacked. Download the zip from this repo's [latest release](https://github.com/dandwhelan/SpeakStone_Spoken_Lore/releases/latest).
+7,772 clips, 0.74 GB unpacked. Download the zip from this repo's [latest release](https://github.com/dandwhelan/SpeakStone_Spoken_Lore/releases/latest).
 
 ## Install
 
@@ -22,13 +22,13 @@ Spoken plays quest and gossip packs on Retail once its quests module runs there,
 
 | Pack | What is in it | Size |
 | --- | --- | --- |
-| [SpeakStone Quests 1: Classic to Wrath of the Lich King](https://github.com/dandwhelan/SpeakStone_Spoken_Quests1) | Classic quests (Alliance 3,753, Horde 3,494, Shared 3,911 lines)<br>The Burning Crusade quests (Alliance 407, Horde 392, Shared 717 lines)<br>Wrath of the Lich King quests (Alliance 2,235, Horde 2,095 lines) | 1,252 MB |
-| [SpeakStone Quests 2: Wrath of the Lich King to Mists of Pandaria](https://github.com/dandwhelan/SpeakStone_Spoken_Quests2) | Wrath of the Lich King quests (Shared 2,893 lines)<br>Cataclysm quests (Alliance 4,374, Horde 4,079, Shared 3,447 lines)<br>Mists of Pandaria quests (Alliance 928, Horde 946 lines) | 1,080 MB |
-| [SpeakStone Quests 3: Mists of Pandaria to Legion](https://github.com/dandwhelan/SpeakStone_Spoken_Quests3) | Mists of Pandaria quests (Shared 2,985 lines)<br>Warlords of Draenor quests (Alliance 1,650, Horde 1,664, Shared 1,707 lines)<br>Legion quests (Alliance 465, Horde 403, Shared 7,490 lines) | 944 MB |
-| [SpeakStone Quests 4: Battle for Azeroth to Dragonflight](https://github.com/dandwhelan/SpeakStone_Spoken_Quests4) | Battle for Azeroth quests (Alliance 3,734, Horde 3,521, Shared 2,810 lines)<br>Shadowlands quests (Alliance 163, Horde 177, Shared 6,161 lines)<br>Dragonflight quests (Alliance 295, Horde 271 lines) | 957 MB |
-| [SpeakStone Quests 5: Dragonflight to Midnight](https://github.com/dandwhelan/SpeakStone_Spoken_Quests5) | Dragonflight quests (Shared 6,517 lines)<br>The War Within quests (Alliance 74, Horde 72, Shared 5,193 lines)<br>Midnight quests (Alliance 50, Horde 68, Shared 3,859 lines) | 908 MB |
-| [SpeakStone Gossip](https://github.com/dandwhelan/SpeakStone_Spoken_Gossip) | NPC greetings and gossip from every expansion: 18,633 lines, 9,061 NPCs | 824 MB |
+| [SpeakStone Quests 1: Classic to Wrath of the Lich King](https://github.com/dandwhelan/SpeakStone_Spoken_Quests1) | Classic quests (Alliance 3,764, Horde 3,512, Shared 3,924 lines)<br>The Burning Crusade quests (Alliance 407, Horde 392, Shared 717 lines)<br>Wrath of the Lich King quests (Alliance 2,238, Horde 2,102 lines) | 1,256 MB |
+| [SpeakStone Quests 2: Wrath of the Lich King to Mists of Pandaria](https://github.com/dandwhelan/SpeakStone_Spoken_Quests2) | Wrath of the Lich King quests (Shared 2,905 lines)<br>Cataclysm quests (Alliance 4,403, Horde 4,107, Shared 3,461 lines)<br>Mists of Pandaria quests (Alliance 936, Horde 946 lines) | 1,088 MB |
+| [SpeakStone Quests 3: Mists of Pandaria to Legion](https://github.com/dandwhelan/SpeakStone_Spoken_Quests3) | Mists of Pandaria quests (Shared 2,987 lines)<br>Warlords of Draenor quests (Alliance 1,656, Horde 1,665, Shared 1,709 lines)<br>Legion quests (Alliance 466, Horde 406, Shared 7,503 lines) | 945 MB |
+| [SpeakStone Quests 4: Battle for Azeroth to Dragonflight](https://github.com/dandwhelan/SpeakStone_Spoken_Quests4) | Battle for Azeroth quests (Alliance 3,737, Horde 3,522, Shared 2,811 lines)<br>Shadowlands quests (Alliance 161, Horde 176, Shared 6,162 lines)<br>Dragonflight quests (Alliance 295, Horde 271 lines) | 957 MB |
+| [SpeakStone Quests 5: Dragonflight to Midnight](https://github.com/dandwhelan/SpeakStone_Spoken_Quests5) | Dragonflight quests (Shared 6,521 lines)<br>The War Within quests (Alliance 74, Horde 72, Shared 5,197 lines)<br>Midnight quests (Alliance 50, Horde 68, Shared 3,860 lines) | 909 MB |
+| [SpeakStone Gossip](https://github.com/dandwhelan/SpeakStone_Spoken_Gossip) | NPC greetings and gossip from every expansion: 18,644 lines, 9,061 NPCs | 826 MB |
 | [SpeakStone Books](https://github.com/dandwhelan/SpeakStone_Spoken_Books) | Books, letters and plaques from every expansion: 924 books, 2,524 pages | 302 MB |
-| [SpeakStone Lore](https://github.com/dandwhelan/SpeakStone_Spoken_Lore) (this one) | Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 662 MB |
+| [SpeakStone Lore](https://github.com/dandwhelan/SpeakStone_Spoken_Lore) (this one) | Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 801 MB |
 
 SpeakStone's own add-on: [SpeakStone_Main](https://github.com/dandwhelan/SpeakStone_Main).
