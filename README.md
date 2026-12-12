@@ -12,7 +12,7 @@ A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakSton
 
 1. Install Spoken (Retail).
 2. Unzip `SpokenCommunity_speakstonelore.zip` into `World of Warcraft\_retail_\Interface\AddOns`, or install it from Spoken Manager's Community page once it is listed there.
-3. In game, open Spoken's settings, go to **Language** and add **English (SpeakStone)** to your voices. Until you do, nothing in this pack plays.
+3. Log in. The pack puts **English (SpeakStone)** first in Spoken's voices on each character, once, and says so in chat. To change the order, or take it out, use Spoken's settings > **Language**.
 
 Every SpeakStone pack joins the same voice, so install as many as you like.
 
