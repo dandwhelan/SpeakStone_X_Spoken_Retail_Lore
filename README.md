@@ -1,3 +1,5 @@
+<img src="logo.png" alt="SpeakStone X Spoken" width="128">
+
 # SpeakStone X Spoken - Retail - Lore
 
 A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakStone. Voices similar to the in-game characters. Unofficial; not affiliated with Blizzard Entertainment.
@@ -11,7 +13,7 @@ A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakSton
 ## Install
 
 1. Install Spoken 3.17.0 or later (the first version whose quests, books, places and bosses run on Retail).
-2. Unzip `SpokenCommunity_speakstonelore.zip` into `World of Warcraft\_retail_\Interface\AddOns`, or install it from Spoken Manager's Community page once it is listed there.
+2. Unzip `SpokenCommunity_speakstonelore.zip` into `World of Warcraft\_retail_\Interface\AddOns`, or install it from Spoken Manager's Community page.
 3. Log in. The pack puts **English (SpeakStone)** first in Spoken's voices on each character, once, and says so in chat. To change the order, or take it out, use Spoken's settings > **Language**.
 
 Every SpeakStone pack joins the same voice, so install as many as you like.
