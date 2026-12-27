@@ -4,9 +4,9 @@ A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakSton
 
 ## What is in this pack
 
-- Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories
+- Lore: 225 zone stories, 6,070 area stories, 239 dungeon, raid and delve stories (35 delves), 1,259 boss stories
 
-7,772 clips, 0.75 GB unpacked. Download the zip from this repo's [latest release](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore/releases/latest).
+7,780 clips, 0.75 GB unpacked. Download the zip from this repo's [latest release](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore/releases/latest).
 
 ## Install
 
@@ -29,6 +29,6 @@ For Retail only: these packs do not work in WoW Forever, Classic Era or the Anni
 | [SpeakStone X Spoken - Retail - Quests 5: Dragonflight to Midnight](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests5) | Dragonflight quests (Shared 6,078 lines)<br>The War Within quests (Alliance 73, Horde 73, Shared 4,923 lines)<br>Midnight quests (Alliance 45, Horde 55, Shared 3,807 lines) | 884 MB |
 | [SpeakStone X Spoken - Retail - Gossip](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip) | NPC greetings and gossip from every expansion: 19,756 lines, 9,640 NPCs | 912 MB |
 | [SpeakStone X Spoken - Retail - Books](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Books) | Books, letters and plaques from every expansion: 1,070 books, 2,877 pages | 337 MB |
-| [SpeakStone X Spoken - Retail - Lore](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore) (this one) | Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 809 MB |
+| [SpeakStone X Spoken - Retail - Lore](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore) (this one) | Lore: 225 zone stories, 6,070 area stories, 239 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 812 MB |
 
 SpeakStone's own add-on: [SpeakStone_Main](https://github.com/dandwhelan/SpeakStone_Main).
