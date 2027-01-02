@@ -26,13 +26,22 @@ For Retail only: these packs do not work in WoW Forever, Classic Era or the Anni
 
 | Pack | What is in it | Size |
 | --- | --- | --- |
-| [SpeakStone X Spoken - Retail - Quests 1: Classic to Wrath](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests1) | Classic quests (Alliance 843, Horde 881, Shared 764 lines)<br>The Burning Crusade quests (Alliance 1,032, Horde 1,092, Shared 1,895 lines)<br>Wrath of the Lich King quests (Alliance 1,645, Horde 1,642 lines) | 700 MB |
-| [SpeakStone X Spoken - Retail - Quests 2: Wrath to Pandaria](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests2) | Wrath of the Lich King quests (Shared 2,349 lines)<br>Cataclysm quests (Alliance 4,297, Horde 4,038, Shared 3,533 lines)<br>Mists of Pandaria quests (Alliance 856, Horde 875 lines) | 1,058 MB |
-| [SpeakStone X Spoken - Retail - Quests 3: Pandaria to Legion](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests3) | Mists of Pandaria quests (Shared 3,137 lines)<br>Warlords of Draenor quests (Alliance 1,663, Horde 1,673, Shared 1,653 lines)<br>Legion quests (Alliance 402, Horde 337, Shared 7,306 lines) | 947 MB |
-| [SpeakStone X Spoken - Retail - Quests 4: Battle for Azeroth to Dragonflight](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests4) | Battle for Azeroth quests (Alliance 3,541, Horde 3,303, Shared 1,749 lines)<br>Shadowlands quests (Alliance 79, Horde 91, Shared 5,900 lines)<br>Dragonflight quests (Alliance 272, Horde 247 lines) | 864 MB |
-| [SpeakStone X Spoken - Retail - Quests 5: Dragonflight to Midnight](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests5) | Dragonflight quests (Shared 6,078 lines)<br>The War Within quests (Alliance 73, Horde 73, Shared 4,923 lines)<br>Midnight quests (Alliance 45, Horde 55, Shared 3,807 lines) | 884 MB |
-| [SpeakStone X Spoken - Retail - Gossip](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip) | NPC greetings and gossip from every expansion: 19,756 lines, 9,640 NPCs | 912 MB |
-| [SpeakStone X Spoken - Retail - Books](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Books) | Books, letters and plaques from every expansion: 1,070 books, 2,877 pages | 337 MB |
+| [SpeakStone X Spoken - Retail - Classic Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests1) | Classic quests (Alliance 843, Horde 881, Shared 764 lines) | 176 MB |
+| [SpeakStone X Spoken - Retail - The Burning Crusade Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_TheBurningCrusade) | The Burning Crusade quests (Alliance 1,032, Horde 1,092, Shared 1,945 lines) | 303 MB |
+| [SpeakStone X Spoken - Retail - Wrath of the Lich King Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_WrathoftheLichKing) | Wrath of the Lich King quests (Alliance 1,645, Horde 1,642, Shared 2,361 lines) | 388 MB |
+| [SpeakStone X Spoken - Retail - Cataclysm Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests2) | Cataclysm quests (Alliance 4,297, Horde 4,038, Shared 3,534 lines) | 799 MB |
+| [SpeakStone X Spoken - Retail - Mists of Pandaria Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_MistsofPandaria) | Mists of Pandaria quests (Alliance 857, Horde 879, Shared 3,153 lines) | 278 MB |
+| [SpeakStone X Spoken - Retail - Warlords of Draenor Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_WarlordsofDraenor) | Warlords of Draenor quests (Alliance 1,667, Horde 1,673, Shared 1,657 lines) | 298 MB |
+| [SpeakStone X Spoken - Retail - Legion Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests3) | Legion quests (Alliance 402, Horde 337, Shared 7,308 lines) | 469 MB |
+| [SpeakStone X Spoken - Retail - Battle for Azeroth Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests4) | Battle for Azeroth quests (Alliance 3,542, Horde 3,303, Shared 1,750 lines) | 478 MB |
+| [SpeakStone X Spoken - Retail - Shadowlands Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Shadowlands) | Shadowlands quests (Alliance 81, Horde 91, Shared 5,902 lines) | 354 MB |
+| [SpeakStone X Spoken - Retail - Dragonflight Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Dragonflight) | Dragonflight quests (Alliance 272, Horde 247, Shared 6,101 lines) | 374 MB |
+| [SpeakStone X Spoken - Retail - The War Within Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_TheWarWithin) | The War Within quests (Alliance 73, Horde 75, Shared 4,925 lines) | 293 MB |
+| [SpeakStone X Spoken - Retail - Midnight Quests](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests5) | Midnight quests (Alliance 45, Horde 55, Shared 3,866 lines) | 251 MB |
+| [SpeakStone X Spoken - Retail - Gossip 1 (A to G)](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip) | NPC greetings and gossip from every expansion: 7,391 lines, 3,673 NPCs whose names start with A to G | 315 MB |
+| [SpeakStone X Spoken - Retail - Gossip 2 (H to N)](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip_Part2) | NPC greetings and gossip from every expansion: 7,258 lines, 3,301 NPCs whose names start with H to N | 378 MB |
+| [SpeakStone X Spoken - Retail - Gossip 3 (O to Z)](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip_Part3) | NPC greetings and gossip from every expansion: 6,064 lines, 3,319 NPCs whose names start with O to Z | 269 MB |
+| [SpeakStone X Spoken - Retail - Books](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Books) | Books, letters and plaques from every expansion: 1,100 books, 2,917 pages | 344 MB |
 | [SpeakStone X Spoken - Retail - Lore](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore) (this one) | Lore: 225 zone stories, 6,070 area stories, 239 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 812 MB |
 
 SpeakStone's own add-on: [SpeakStone_Main](https://github.com/dandwhelan/SpeakStone_Main).
